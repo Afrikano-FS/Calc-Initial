@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR"> <!-- Definindo o idioma como português do Brasil para mais acessibilidade -->
+<head>
+    <meta charset="UTF-8"> <!-- Codificação de Caracteres para suportar acentos -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <!-- Responsividade para dispositivos móveis -->
+    <title>Calculadora</title> <!-- Título da Pagina, para saber mais acesse: https://about:blank -->
+    <link rel="stylesheet" href="style.css">  <!-- Link para o Css Local -->
+</head>
+<body>
+    <div class="container"> <!-- Container principal para centralizar o conteúdo -->
+        <h1>Calculadora Básica</h1> <!-- Título da Calculadora -->
+        <input type="number" id="num1" placeholder="Digite o primeiro número" aria-label="Primeiro número"> <!-- Input para o primeiro número -->
+        <input type="number" id="num2" placeholder="Digite o segundo número" aria-label="Segundo número"> <!-- Input para o segundo número -->
+    
+        <div class="buttons"> <!-- Container para os botões -->
+            <button id="add" onclick="calcular('+')"" aria-label="Adicionar">+</button> <!-- Botão de Adição -->
+            <button id="subtract" onclick="calcular('-')" aria-label="Subtrair">-</button> <!-- Botão de Subtração -->
+            <button id="multiply" onclick="calcular('*')" aria-label="Multiplicar">*</button> <!-- Botão de Multiplicação -->
+            <button id="divide" onclick="calcular('/')" aria-label="Dividir">/</button> <!-- Botão de Divisão -->
+        </div>
+
+        <p id="resultado">Resultado: </p> <!-- Parágrafo para exibir o resultado -->
+    </div>
+    <script src="script.js" defer></script> <!-- Link para o Script Local com defer para melhorar o carregamento -->
+</body>
+</html>
